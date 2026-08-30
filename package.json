@@ -1,0 +1,19 @@
+{
+  "name": "koishi-plugin-sysinfo",
+  "version": "1.1.0",
+  "description": "查看系统状态（CPU,RAM,GPU），支持QQ官机原生Markdown",
+  "main": "index.js",
+  "keywords": [
+    "koishi",
+    "plugin",
+    "system",
+    "monitor",
+    "info"
+  ],
+  "peerDependencies": {
+    "koishi": "^4.15.0"
+  },
+  "dependencies": {
+    "systeminformation": "^5.33.4"
+  }
+}
